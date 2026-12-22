@@ -1,0 +1,6 @@
+*.class
+*.jar
+*.outhyp
+*.diff
+*.dat
+po-uilib/
